@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MobileApp_MAUI.MainPage"
+             BackgroundColor="White"
+             Shell.NavBarIsVisible="False">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="0">
+
+            <!-- Header Teal Area -->
+            <Border BackgroundColor="#00BCD4"
+                    StrokeThickness="0"
+                    Padding="20,40,20,30">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="0,0,30,30" />
+                </Border.StrokeShape>
+                <VerticalStackLayout Spacing="10" HorizontalOptions="Center">
+
+                    <Label Text="LOGIN"
+                           TextColor="White"
+                           FontSize="28"
+                           FontAttributes="Bold"
+                           CharacterSpacing="3"
+                           HorizontalOptions="Center" />
+
+                    <HorizontalStackLayout HorizontalOptions="Center" Spacing="6">
+                        <Label Text="👩‍🦽" FontSize="26" />
+                        <Label Text="🏃‍♀️" FontSize="26" />
+                        <Label Text="❤️‍🩹" FontSize="36" />
+                        <Label Text="🏋️‍♂️" FontSize="26" />
+                        <Label Text="👨‍🦯" FontSize="26" />
+                        <Label Text="🚭" FontSize="26" />
+                        <Label Text="👩‍⚕️" FontSize="26" />
+                    </HorizontalStackLayout>
+
+                    <HorizontalStackLayout HorizontalOptions="Center" Spacing="6">
+                        <Label Text="🥗" FontSize="26" />
+                        <Label Text="🍾" FontSize="26" />
+                        <Label Text="🩺" FontSize="36" />
+                        <Label Text="🍎" FontSize="26" />
+                        <Label Text="💧" FontSize="26" />
+                        <Label Text="💗" FontSize="26" />
+                        <Label Text="♿" FontSize="26" />
+                    </HorizontalStackLayout>
+
+                    <Label Text="Your Health, Our Priority"
+                           TextColor="#E0F7FA"
+                           FontSize="13"
+                           CharacterSpacing="1"
+                           HorizontalOptions="Center" />
+
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Form Area -->
+            <VerticalStackLayout Padding="24,20" Spacing="14">
+
+                <!-- NHS Notice -->
+                <Label Text="By logging in, you agree to maintain data confidentiality as per NHS and Data Protection Act guidelines."
+                       FontSize="11"
+                       TextColor="#888888"
+                       HorizontalTextAlignment="Center"
+                       LineHeight="1.4" />
+
+                <!-- Username Field -->
+                <Border Stroke="#DDDDDD"
+                        StrokeThickness="1"
+                        BackgroundColor="#FAFAFA"
+                        Padding="12,4">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="12" />
+                    </Border.StrokeShape>
+                    <HorizontalStackLayout Spacing="8" VerticalOptions="Center">
+                        <Label Text="✉️" FontSize="18" VerticalOptions="Center" />
+                        <Entry x:Name="UsernameEntry"
+                               Placeholder="Enter your Username"
+                               PlaceholderColor="#999999"
+                               TextColor="#333333"
+                               FontSize="14"
+                               HorizontalOptions="FillAndExpand"
+                               BackgroundColor="Transparent" />
+                    </HorizontalStackLayout>
+                </Border>
+
+                <!-- Password Field -->
+                <Border Stroke="#DDDDDD"
+                        StrokeThickness="1"
+                        BackgroundColor="#FAFAFA"
+                        Padding="12,4">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="12" />
+                    </Border.StrokeShape>
+                    <HorizontalStackLayout Spacing="8" VerticalOptions="Center">
+                        <Label Text="🔑" FontSize="18" VerticalOptions="Center" />
+                        <Entry x:Name="PasswordEntry"
+                               Placeholder="Password"
+                               PlaceholderColor="#999999"
+                               TextColor="#333333"
+                               FontSize="14"
+                               IsPassword="True"
+                               HorizontalOptions="FillAndExpand"
+                               BackgroundColor="Transparent" />
+                        <Label x:Name="EyeIcon"
+                               Text="👁️"
+                               FontSize="18"
+                               VerticalOptions="Center">
+                            <Label.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnTogglePassword" />
+                            </Label.GestureRecognizers>
+                        </Label>
+                    </HorizontalStackLayout>
+                </Border>
+
+                <!-- Forgot Password -->
+                <Label Text="Forgot Password?"
+                       TextColor="#00BCD4"
+                       FontSize="13"
+                       HorizontalOptions="End">
+                    <Label.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnForgotPassword" />
+                    </Label.GestureRecognizers>
+                </Label>
+
+                <!-- Login Button -->
+                <Button Text="LOGIN"
+                        BackgroundColor="#00BCD4"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        FontSize="16"
+                        CharacterSpacing="2"
+                        CornerRadius="30"
+                        HeightRequest="54"
+                        Clicked="OnLoginClicked" />
+
+                <!-- Trouble Box -->
+                <Border BackgroundColor="#E0F7FA"
+                        StrokeThickness="0"
+                        Padding="12">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="8" />
+                    </Border.StrokeShape>
+                    <Label Text="ℹ️  Having trouble logging in?"
+                           TextColor="#0097A7"
+                           FontSize="13" />
+                </Border>
+
+                <!-- Footer -->
+                <Label Text="© 2025 AN Computing Ltd — All Rights Reserved"
+                       FontSize="10"
+                       TextColor="#AAAAAA"
+                       HorizontalTextAlignment="Center"
+                       Margin="0,10,0,0" />
+                <Label Text="v7.0.100.130  |  helpdesk@1s4h.co.uk"
+                       FontSize="10"
+                       TextColor="#AAAAAA"
+                       HorizontalTextAlignment="Center" />
+
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

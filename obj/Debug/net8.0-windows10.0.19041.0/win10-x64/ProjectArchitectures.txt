@@ -1,0 +1,1 @@
+E:\MobileApp\MobileApp_MAUI\MobileApp_MAUI.csproj;x64
